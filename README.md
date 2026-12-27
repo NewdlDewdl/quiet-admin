@@ -6,7 +6,9 @@ Windows covers the screen and asks "Do you want to allow this app to make change
 
 ## Use
 
-Open PowerShell with "Run as administrator", in this folder:
+[Download it](https://github.com/NewdlDewdl/quiet-admin/archive/refs/heads/main.zip) and unzip it, or `git clone https://github.com/NewdlDewdl/quiet-admin`. It is one PowerShell file with nothing to install, for the PowerShell that comes with Windows.
+
+Open PowerShell with "Run as administrator", go to that folder with `cd`, and run:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\quiet-admin.ps1 apply
@@ -50,3 +52,7 @@ Write the settings as s = (c, d, u): `ConsentPromptBehaviorAdmin`, `PromptOnSecu
 - It is for accounts in the Administrators group. Standard accounts are still asked for a password.
 - On a work or school computer, the organization's policy can set the value back.
 - Windows 11's optional "administrator protection" uses a different setting, so prompts stay there.
+
+## License
+
+MIT
